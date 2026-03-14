@@ -1,5 +1,5 @@
 # PortsScanner
-
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 # Scanner de Portas TCP com Estimativa de SO
 
 Este é um scanner de portas TCP desenvolvido em Python, que permite escanear um intervalo de portas de um host, identificar serviços conhecidos, coletar banners e estimar o sistema operacional do alvo com base nas respostas.
